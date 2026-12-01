@@ -86,4 +86,11 @@ In rough order of necessity.
 * Automate updates:  when client updates content files in S3 bucket, the build process should be triggered via lambda function and new build files to saved to S3 bucket
 
 
+# Cloudflare Tests Dec 2026
+1. View the test site at https://dralexgreaney.autumn-fjeld.workers.dev
+2. Find text to fix/change somewhere on the site
+3. Locate the relevant json data file in https://github.com/autumnfjeld/dralexgreaney/tree/master/src/json-data
+4. Click edit this file in the toolbar above the file (look for the pencil icon)
+5. ommit the change: look for the green Commit changes... button top right of file editing window
+6. Wait a few minutes and check back at https://dralexgreaney.autumn-fjeld.workers.dev to see if change deployed
 
